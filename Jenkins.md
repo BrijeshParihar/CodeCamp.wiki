@@ -12,11 +12,10 @@ but it’s generally considered a best practice to create a Jenkinsfile and chec
 a Jenkinsfile is a text file that contains the definition of a Jenkins Pipeline and stored into source control tool like git. 
 
 ## example 
-
+ 
 pipeline {
     agent any
-
-    stages {
+stages {
         stage('Build') {
             steps {
                 echo 'Building..'
