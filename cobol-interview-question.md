@@ -1,5 +1,5 @@
 # 	Index and subscript difference(follow up question 1) where we define subscript and what is picture clause for it)
-Answer- > Index is displacement or address from the starting position while subscript is occurrence of any array
+Answer- > Index is displacement or address from the starting position while subscript is occurrence of any array.
 Subscript need separate declaration in working storage section as pic 9(04) comp. there is no need separate declaration for index              
 We can define index by indexed by keyword in occur clause.
 
