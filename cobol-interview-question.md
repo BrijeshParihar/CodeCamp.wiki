@@ -5,19 +5,19 @@ We can define index by indexed by keyword in occur clause.
 
 #	Search and search all difference (when will you use search and search all)
 Answer- > search is sequential search and search all is binary search 
-When table has less record when we can go with search else search all 
+When table has less record when we can go with search else search all. 
 In search we have to initialize index but in search all there no need to initialize index explicitly.
 
 # 	Static call and dynamic call (when will you use static call and when will you use dynamic call.)
-In Static call : Object module of main program and subprogram are link-edit within a single link card and create single load module 
+In Static call : Object module of main program and subprogram are link-edit within a single link card and create single load module. 
 In dynamic call: Object module of main program and subprogram are link-edit separately and create separate load module.
-If subprogram frequently changed or called by many programs then we will use dynamic call else static call.(Performance  wise static call is best) 
+If subprogram frequently changed or called by many programs then we will use dynamic call else static call.(Performance wise static call is best) 
 
 # if A calls B as static and there is some changes in B then what things need to be taken care
 Answer- > in this case we have to compile both program 
 
 #	CALL BY REFERENCE, CALL BY CONTENT. 
-In CALL BY REFERENCE:  the calling program passes only address of data to the subprogram. If subprogram update any value then it will be reflected in the main program as well . ( CALL BY REFERENCE is default)
+In CALL BY REFERENCE:  the calling program passes only address of data to the subprogram. If subprogram update any value then it will be reflected in the main program as well . ( CALL BY REFERENCE is default).
 In CALL BY CONTENT: the calling program passes only the copy of content to the subprogram. If the subprogram updates any literal value then it will not be reflected in the main program.
 
 #	Difference between INCLUDE and COPY. 
