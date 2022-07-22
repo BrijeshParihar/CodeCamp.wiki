@@ -10,7 +10,7 @@ eg:
   
 list. Stream().filter(item-> item%2==0).forEach(s->System.out.print(s));
 
-# map-
+# map()
 Map is intermediate function it takes "Function" (The function is a functional interface and has a method apply(). This method takes a value and returns another value.) as input and returns a another steam modified data.
 
 
