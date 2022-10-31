@@ -115,21 +115,29 @@ LINKAGE SECTION.
 #	How compare two file and put common record in output file.
 First we will sort both input files in ASCENDING ORDER either using sort JCL and internal sort 
 Read file1 , file2
+
 Perform PARA-1 UNTIL (FILEI1 = EOF) OR (FILE2= EOF)
 
 PARA-1.
 
 IF FILE1 == FILE2
+
    WRITE FILE1 to OUTPUT-FILE
+
    READ FILE1,FILE2
+
 END-IF
 
 IF FILE1 < FILE2
+
    READ FILE1
+
 END-IF
 
 IF FILE12<FILE1
+
    READ FILE2
+
 END-IF
 
 END-PARA-1.
