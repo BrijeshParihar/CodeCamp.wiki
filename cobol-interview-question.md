@@ -135,5 +135,5 @@ END-IF
 END-PARA-1.
 
 
-#	DB2 Cobol restart logic or how to lead millions of record from file to to db2 table.
+#	DB2 Cobol restart logic or how to handle millions of record from file to load into db2 table.
 
