@@ -25,3 +25,7 @@ Syntax for instruction :
 |ENTRYPOINT	|Set default command for container start |	Only one entry per build stage|
 |EXPOSE		|Define port assignments for running container |	Ports must be exposed when starting the container|
 |VOLUME		|Include directory in the image as a volume when starting the container in the host system	| -|
+
+'From instruction :' 
+The FROM instruction sets the base image on which subsequent instructions operate.This instruction may only exist once per build stage and must appear as the first instruction. There is one caveat, the ARG instruction may appear before the FROM instruction. Each Docker image has exactly one base image.
+
