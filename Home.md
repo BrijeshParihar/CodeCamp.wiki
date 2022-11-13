@@ -28,11 +28,22 @@ Syntax for instruction :
 
 `From instruction` The FROM instruction sets the base image on which subsequent instructions operate. This instruction may only exist once per build stage and must appear as the first instruction. There is one caveat, the ARG instruction may appear before the FROM instruction. Each Docker image has exactly one base image.
 
-FROM [--platform=<platform>] <image>[:<tag>] [AS <name>]
+ FROM [--platform=<platform>] <image>[:<tag>] [AS <name>] 
+
+
+
 eg: FROM ubuntu
 
-`ENV`  
 
+`ARG user` The ARG instruction declares a variable in the Dockerfile that is only available during the build process. The value of a variable declared with ARG is passed as a command line argument when the build process is started. Here is an example in which we are declaring the “user” build variable.
 
+ARG user
 
+When we start the build process, we pass the actual value of the variable:
+
+docker build --build-arg user=brijesh
+
+When declaring the variable, you can choose to specify a default value. If a suitable argument is not passed when starting the build process, the variable is given the default value.
+
+ARG user=tester
 
