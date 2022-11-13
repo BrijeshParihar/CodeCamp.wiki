@@ -51,5 +51,27 @@ ARG user=tester
 
 ENV version="1.0"
 
+`WORKDIR` The WORKDIR instruction is used to change directories during the build process.(The WORKDIR instruction is roughly equivalent to the cd command on the command line.)
+
+`USER` The USER instruction is used to change the current (Linux) user.
+
+`COPY and ADD instructions` The COPY instructions is used to copy files and directories from local to the Docker image. The ADD instruction behaves nearly identically, but it can retrieve URL resources and unpacks compressed files.
+
+
+COPY source destination
+Add source destination 
+
+If you want to add a xx.tar.gz to a /usr/local in container, unzip it, and then remove the useless compressed package.
+
+For COPY:
+
+COPY resources/jdk-7u79-linux-x64.tar.gz /tmp/
+RUN tar -zxvf /tmp/jdk-7u79-linux-x64.tar.gz -C /usr/local
+RUN rm /tmp/jdk-7u79-linux-x64.tar.gz
+For ADD:
+
+ADD resources/jdk-7u79-linux-x64.tar.gz /usr/local/
+
+
 
 
