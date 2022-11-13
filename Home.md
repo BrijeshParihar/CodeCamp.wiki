@@ -66,11 +66,30 @@ If you want to add a xx.tar.gz to a /usr/local in container, unzip it, and then 
 For COPY:
 
 COPY resources/jdk-7u79-linux-x64.tar.gz /tmp/
+
 RUN tar -zxvf /tmp/jdk-7u79-linux-x64.tar.gz -C /usr/local
+
 RUN rm /tmp/jdk-7u79-linux-x64.tar.gz
+
 For ADD:
 
 ADD resources/jdk-7u79-linux-x64.tar.gz /usr/local/
+
+
+`RUN instruction' Execute commands in during build process.
+
+RUN echo "Hello $(whoami)"
+RUN chmod 777 /usr/test.txt
+
+
+`CMD and ENTRYPOINT instructions`  CMD and ENTRYPOINT instructions execute a command when the container is started. There is a little difference between the two instructions.
+<Instruction> ["executable", "parameter no. 1", "parameter no. 2", ...]
+
+A CMD command is used to set a default command that gets executed once you run the Docker Container. In case you provide a command with the Docker run command, the CMD arguments get ignored from the dockerfile
+
+An ENTRYPOINT command, unlike CMD, does not ignore additional parameters that you specify in your Docker run command.
+
+
 
 
 
