@@ -8,7 +8,7 @@ A Docker image is a file that contains set instructions. Docker images is used c
 Container is running instance of a docker image and it is lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host. we can run a container by using a image.(Dockerfile > Docker image > Docker container.)
 
 ## Dockerfile
-Dockerfile is a recipe for creating an image. its contains set of instructions for an creating image. we creates image with the help  of { docker build -t <ImageName> . } command. When we run `docker run -it <ImageName>` command then its creates container.
+Dockerfile is a recipe for creating an image. its contains set of instructions for an creating image. we creates image with the help  of ` docker build -t <ImageName> . ` command. When we run `docker run -it <ImageName>` command then its creates container.
 
 Syntax for instruction :
 
