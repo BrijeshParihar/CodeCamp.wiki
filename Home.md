@@ -18,13 +18,8 @@ Syntax for instruction :
 |ARG		|Declare command line parameters for build process |	May appear before the FROM instruction|
 |WORKDIR 	|	Change current directory	|-
 |USER		|Change user and group membership	| -
-|COPY		|Copy files and directories to the image |	|COPY resources/jdk-7u79-linux-x64.tar.gz /tmp/
-
-                                                                 RUN tar -zxvf /tmp/jdk-7u79-linux-x64.tar.gz -C /usr/local
-
-                                                                 RUN rm /tmp/jdk-7u79-linux-x64.tar.gz
-
-|ADD		|Copy files and directories to the image |	Creates new layer; use is discouraged|
+|COPY		|Copy files and directories to the image from local 	| just copy  |
+|ADD		|Copy files and directories to the image from local/URL | copy , unzip , and delete zip file |
 |RUN		|Execute command in image during build process |	Creates new layer|
 |CMD		|Set default arguments for container start |	Only one entry per build stage|
 |ENTRYPOINT	|Set default command for container start |	Only one entry per build stage|
