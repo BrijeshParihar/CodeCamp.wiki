@@ -3,7 +3,7 @@ Docker is open-source platform that provides the ability to package, ship and ru
 ## Container
 Container is running instance of a docker image and it is lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host. we can run a container by using a image.(Dockerfile > Docker image > Docker container.)
 
-## Docker Image
+## Dockerfile
 Dockerfile is a recipe for creating an image. its contains set of instructions for an creating image.  
 
 Syntax for instruction :
@@ -28,14 +28,14 @@ Syntax for instruction :
 
 `From instruction` The FROM instruction sets the base image on which subsequent instructions operate. This instruction may only exist once per build stage and must appear as the first instruction. There is one caveat, the ARG instruction may appear before the FROM instruction. Each Docker image has exactly one base image.
 
- FROM [--platform=<platform>] <image>[:<tag>] [AS <name>] 
+ FROM image[:<tag>] [AS <name>] 
 
 
 
 eg: FROM ubuntu
 
 
-`ARG user` The ARG instruction declares a variable in the Dockerfile that is only available during the build process. The value of a variable declared with ARG is passed as a command line argument when the build process is started. Here is an example in which we are declaring the “user” build variable.
+`ARG` The ARG instruction declares a variable in the Dockerfile that is only available during the build process. The value of a variable declared with ARG is passed as a command line argument when the build process is started. Here is an example in which we are declaring the “user” build variable.
 
 ARG user
 
@@ -46,4 +46,10 @@ docker build --build-arg user=brijesh
 When declaring the variable, you can choose to specify a default value. If a suitable argument is not passed when starting the build process, the variable is given the default value.
 
 ARG user=tester
+
+`ENV instruction` The ARG instruction declares a variable in the Dockerfile that is  available during the build and container run process.
+
+ENV version="1.0"
+
+
 
