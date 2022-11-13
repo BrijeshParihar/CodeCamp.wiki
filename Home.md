@@ -1,4 +1,4 @@
-https://docs.docker.com/engine/reference/commandline/image_prune/
+https://docs.docker.com/engine/reference/commandline
 ## Docker 
 Docker is open-source platform that provides the ability to package, ship and run an application anywhere in a loosely isolated environment.
 ## Container
